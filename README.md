@@ -2,6 +2,8 @@
 
 Este é um projeto de **site de aluguel de carros**, chamado **Alucar**, desenvolvido totalmente por mim para praticar **HTML e CSS**, com foco no uso de **inputs e formulários**.
 
+📅 **Produzido em:** 10/2024
+
 ## Sobre o Projeto
 
 - Site criado do zero, sem frameworks.
